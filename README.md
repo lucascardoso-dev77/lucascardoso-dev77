@@ -1,32 +1,92 @@
-<h1 align="center">Lucas Cardoso</h1>
-<h3 align="center">Analista de Suporte de TI | Infraestrutura | Desenvolvedor</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=Tecnologia+%7C+Inova%C3%A7%C3%A3o+%7C+Solu%C3%A7%C3%B5es;Infraestrutura+de+TI+%7C+Redes;Microsoft+365+%7C+Entra+ID;Desenvolvimento+%7C+Automa%C3%A7%C3%A3o" alt="Áreas de atuação" />
+  <img src="banner.svg" width="100%" alt="Lucas Cardoso - Suporte, Infraestrutura e Desenvolvimento" />
 </p>
 
 <p align="center">
-  <a href="https://lucascardoso-dev77.github.io/"><img src="https://img.shields.io/badge/Abrir_portf%C3%B3lio_interativo-3FB950?style=for-the-badge" alt="Abrir portfólio interativo" /></a>
-  <a href="https://www.linkedin.com/in/lucas-profissional"><img src="https://img.shields.io/badge/LinkedIn-Conectar-181818?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <b>Técnico de TI na CiX - Citizen Experience</b>
 </p>
 
----
+<p align="center">
+  <a href="https://lucascardosoti.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B5CAD?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/lucas-profissional"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:lucas.cardoso.info@gmail.com"><img src="https://img.shields.io/badge/E--mail-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</p>
 
-## Sobre mim
+<p align="center">
+  <a href="#sobre">Sobre</a> ·
+  <a href="#competências">Competências</a> ·
+  <a href="#experiência">Experiência</a> ·
+  <a href="#projetos">Projetos</a> ·
+  <a href="#formação">Formação</a> ·
+  <a href="https://lucascardosoti.netlify.app/#contato">Contato</a>
+</p>
 
-Sou um profissional de TI apaixonado por tecnologia, infraestrutura, redes e desenvolvimento de software.
+## Sobre
 
-Atualmente atuo na área de suporte e infraestrutura de TI, com foco em soluções tecnológicas, administração de ambientes, melhoria de processos e resolução de problemas.
+Profissional de TI com experiência em suporte, redes e infraestrutura, e atuação em desenvolvimento de software. Tenho foco em resolver problemas reais, melhorar processos e entregar soluções eficientes.
 
-Tenho interesse em aprender novas tecnologias e desenvolver soluções que resolvam problemas reais.
+## Como eu atuo
+
+```mermaid
+flowchart LR
+    A[Chamado ou necessidade] --> B[Diagnóstico]
+    B --> C[Suporte e infraestrutura]
+    B --> D[Desenvolvimento e automação]
+    C --> E[Solução entregue]
+    D --> E
+```
+
+## Competências
+
+<details open>
+<summary><b>Ver tecnologias por área</b></summary>
+<br>
+
+| Área | Tecnologias |
+|---|---|
+| **Infraestrutura e redes** | Microsoft 365 · Entra ID · Active Directory · Intune · Fortinet |
+| **Desenvolvimento** | Python · JavaScript · C# (Windows Forms) · HTML · CSS |
+| **Banco de dados** | PostgreSQL · SQL |
+
+</details>
+
+## Experiência
 
 <details>
-<summary><b>O que eu faço (clique para abrir)</b></summary>
+<summary><b>Ver trajetória profissional</b></summary>
+<br>
 
-- Suporte técnico e infraestrutura de TI
-- Administração do Microsoft 365 e Entra ID
-- Redes
-- Desenvolvimento em C# Windows Forms
-- Automação
+| Período | Cargo | Empresa |
+|---|---|---|
+| ago/2026 – atual | Técnico de TI | CiX - Citizen Experience |
+| out/2025 – ago/2026 | Analista de Suporte TI (Trainee, Júnior 1 e 2) | Speedy Sistemas |
+| 2025 | Estágio como Técnico em Informática | CiX - Citizen Experience |
+
+</details>
+
+## Projetos
+
+<details>
+<summary><b>Ver projetos</b></summary>
+<br>
+
+| Projeto | Tecnologias |
+|---|---|
+| **LC Gestão Empresarial** | Python · PyQt6 · PostgreSQL |
+| **Despachante SaaS** | React · Next.js · Supabase |
+| **Cardápio Rápido** | Netlify · Supabase · Mercado Pago |
+
+</details>
+
+## Formação
+
+<details>
+<summary><b>Ver formação e certificações</b></summary>
+<br>
+
+- Graduação em Gestão Pública – UNIMONTES
+- Técnico em Informática – Grau Técnico
+- Information Technology Fundamentals – IBM
+- Engenharia de Prompt, Pensamento Computacional, Lógica de Programação e C# Windows Forms – Alura
 
 </details>
