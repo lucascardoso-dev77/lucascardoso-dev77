@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://lucascardosoti.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0e0e10?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/lucas-profissional"><img src="https://img.shields.io/badge/LinkedIn-0e0e10?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/lucas-profissional"><img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=0e0e10&style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:lucas.cardoso.info@gmail.com"><img src="https://img.shields.io/badge/E--mail-0e0e10?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
@@ -18,7 +18,7 @@
   <img src="https://img.shields.io/badge/Microsoft_365-0e0e10?style=for-the-badge" alt="Microsoft 365" />
   <img src="https://img.shields.io/badge/Entra_ID-0e0e10?style=for-the-badge" alt="Entra ID" />
   <img src="https://img.shields.io/badge/Active_Directory-0e0e10?style=for-the-badge" alt="Active Directory" />
-  <img src="https://img.shields.io/badge/Intune-0e0e10?style=for-the-badge" alt="Intune" />
+  <img src="https://img.shields.io/static/v1?label=&message=Intune&color=0e0e10&style=for-the-badge" alt="Intune" />
   <img src="https://img.shields.io/badge/Redes-0e0e10?style=for-the-badge" alt="Redes" />
   <img src="https://img.shields.io/badge/VLAN-0e0e10?style=for-the-badge" alt="VLAN" />
 </p>
